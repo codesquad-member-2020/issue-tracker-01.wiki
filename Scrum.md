@@ -146,7 +146,9 @@ Fixes # (issue)
 ### 🦄 Reese
 
 - 오늘 할 일
-    - 기획서 분석 및 1주차 milestone 작성
+    - 기획서 분석 후
+       - [tasklist](https://docs.google.com/spreadsheets/d/1U-_ApHx159JGWFy9P9KViVSK9zQEAFZmE7JAQ2qmW0c/edit#gid=0) 작성
+       - 1주차 issue생성 및 milestone 작성
     - 사용 기술 스택 선정 및 학습 (Redux 도입해보고 싶어요)
 - 컨디션
     - 나른한 느낌이 있긴 하지만 좋은 편입니다.
