@@ -9,6 +9,8 @@
 
 - [Scrum-HackMD](https://hackmd.io/DUQPq-RWTc-1_t5fSvHa9w)
 
+## [Scrum](./Scrum)
+
 ## Ground Rule
 
 ### ⏰ TimeRule
