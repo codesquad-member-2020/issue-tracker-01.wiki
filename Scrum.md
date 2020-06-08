@@ -160,6 +160,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.09 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🦄 Reese
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -185,6 +187,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.10 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🐱 Dion
 
 ### 🚌 Alex
 
@@ -212,6 +216,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.11 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🚌 Alex
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -237,6 +243,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.12 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🦄 Reese
 
 ### 🚌 Alex
 
@@ -266,6 +274,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.15 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🐱 Dion
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -291,6 +301,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.16 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🚌 Alex
 
 ### 🚌 Alex
 
@@ -318,6 +330,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.17 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🦄 Reese
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -344,6 +358,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.18 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🐱 Dion
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -369,6 +385,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.19 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🚌 Alex
 
 ### 🚌 Alex
 
@@ -398,6 +416,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.22 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🦄 Reese
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -423,6 +443,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.23 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🐱 Dion
 
 ### 🚌 Alex
 
@@ -450,6 +472,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.24 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🚌 Alex
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -476,6 +500,8 @@ Fixes # (issue)
 <details markdown="1">
 <summary>20.06.25 일일 스크럼</summary>
 
+## ⭐️ Scrum Master: 🦄 Reese
+
 ### 🚌 Alex
 
 - 어제 한 일
@@ -501,6 +527,8 @@ Fixes # (issue)
 
 <details markdown="1">
 <summary>20.06.26 일일 스크럼</summary>
+
+## ⭐️ Scrum Master: 🐱 Dion
 
 ### 🚌 Alex
 
