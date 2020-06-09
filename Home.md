@@ -1,7 +1,5 @@
 # Github Issue Tracker 1팀 위키
 
-## [API Document](https://github.com/codesquad-member-2020/issue-tracker-01/wiki/API-Document)
-
 ## Member
 
 | Class | Nickname                       |
@@ -10,6 +8,8 @@
 | FE    | [🦄 Reese][reese]               |
 
 - [Scrum-HackMD](https://hackmd.io/DUQPq-RWTc-1_t5fSvHa9w)
+
+## [API Document](https://github.com/codesquad-member-2020/issue-tracker-01/wiki/API-Document)
 
 ## [Scrum](./Scrum)
 
