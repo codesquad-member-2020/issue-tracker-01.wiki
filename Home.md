@@ -1,5 +1,7 @@
 # Github Issue Tracker 1팀 위키
 
+[API Document](https://github.com/codesquad-member-2020/issue-tracker-01/wiki/API-Document)
+
 ## Member
 
 | Class | Nickname                       |
