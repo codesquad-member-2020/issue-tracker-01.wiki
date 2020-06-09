@@ -10,6 +10,7 @@
 - [Scrum-HackMD](https://hackmd.io/DUQPq-RWTc-1_t5fSvHa9w)
 
 ## [API Document](https://github.com/codesquad-member-2020/issue-tracker-01/wiki/API-Document)
+> [HackMd](https://hackmd.io/lScyiaPnQ3SECxKChGU-iw?edit)
 
 ## [Scrum](./Scrum)
 
