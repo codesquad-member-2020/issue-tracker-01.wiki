@@ -80,8 +80,8 @@ Mock API응답:
     {
       "issueNumber": 1,
       "title": "Test Issue",
-      "createdAt": "2020-06-10T21:12:18.453",
-      "updatedAt": "2020-06-10T21:12:18.453",
+      "createdAt": "2020-06-10 23:06:18",
+      "updatedAt": "2020-06-10 23:06:18",
       "author": {
         "id": 1,
         "userId": "dion",
@@ -115,8 +115,8 @@ Mock API응답:
     {
       "issueNumber": 3,
       "title": "Test Issue3",
-      "createdAt": "2020-06-10T21:12:18.453",
-      "updatedAt": "2020-06-10T21:12:18.453",
+      "createdAt": "2020-06-10 23:06:18",
+      "updatedAt": "2020-06-10 23:06:18",
       "author": {
         "id": 2,
         "userId": "alex",
