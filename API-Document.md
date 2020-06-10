@@ -68,3 +68,92 @@ q는 아직 검색 안됨
   ]
 }
 ```
+
+Mock API응답:
+
+<details markdown="1">
+<summary>Mock API 응답</summary>
+
+```json
+{
+  "issues": [
+    {
+      "issueNumber": 1,
+      "title": "Test Issue",
+      "createdAt": "2020-06-10T21:12:18.453",
+      "updatedAt": "2020-06-10T21:12:18.453",
+      "author": {
+        "id": 1,
+        "userId": "dion",
+        "profileImage": "image1"
+      },
+      "labels": [
+        {
+          "id": 1,
+          "title": "BE",
+          "color": "#FFFFFF"
+        }
+      ],
+      "mileStone": {
+        "id": 1,
+        "title": "Phase1"
+      },
+      "assignees": [
+        {
+          "id": 1,
+          "userId": "dion",
+          "profileImage": "image1"
+        },
+        {
+          "id": 2,
+          "userId": "alex",
+          "profileImage": "image2"
+        }
+      ],
+      "opened": true
+    },
+    {
+      "issueNumber": 3,
+      "title": "Test Issue3",
+      "createdAt": "2020-06-10T21:12:18.453",
+      "updatedAt": "2020-06-10T21:12:18.453",
+      "author": {
+        "id": 2,
+        "userId": "alex",
+        "profileImage": "image2"
+      },
+      "labels": [
+        {
+          "id": 1,
+          "title": "BE",
+          "color": "#FFFFFF"
+        },
+        {
+          "id": 2,
+          "title": "FE",
+          "color": "#000000"
+        }
+      ],
+      "mileStone": {
+        "id": 1,
+        "title": "Phase1"
+      },
+      "assignees": [
+        {
+          "id": 1,
+          "userId": "dion",
+          "profileImage": "image1"
+        },
+        {
+          "id": 2,
+          "userId": "alex",
+          "profileImage": "image2"
+        }
+      ],
+      "opened": true
+    }
+  ]
+}
+```
+
+</details>
