@@ -53,8 +53,6 @@
 
 </details>
 
-
-
 <details markdown="1">
 <summary>20.06.09 일일 스크럼</summary>
 
