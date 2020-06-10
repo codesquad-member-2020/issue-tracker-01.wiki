@@ -32,7 +32,7 @@ q는 아직 검색 안됨
   "issues": [
   {
     "issueNumber": 0,
-    "isOpen": true,
+    "isOpened": true,
     "title": "string",
     "author": {
       "id": 0,
