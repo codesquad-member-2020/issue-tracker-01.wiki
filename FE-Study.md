@@ -120,7 +120,7 @@ const store = createStore(reducer)
 - Reducer라는 이름의 유래
   - ` Array.prototype.reduce(reducer, [initialValue])`에서 따온 것.
   - `reduce()`가 배열의 값을 특정 데이터로 변환하여 반환하는 것처럼, Reducer는 이전 상태값을 인자로 받아서 새로운 '최종 ' store 데이터를 반환한다.
-- [store.combineReducers](https://redux.js.org/api/combinereducers#combinereducersreducers) : 여러 개의 reducer를 프로퍼티로 가지는 객체를 인자로 받아서 하나의 reducer를 반환해주는 메서드
+- [store.combineReducers](https://redux.js.org/api/combinereducers#combinereducersreducers) : 여러 개의 reducer를 프로퍼티로 가지는 객체를 인자로 받아서 하나의 root reducer를 반환한다.
 
 <br />
 
