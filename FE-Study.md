@@ -63,7 +63,7 @@
 
 - Action creator를 사용해서 비동기 제어나 side-effect를 동반하는 작업을 수행할 수 있다. (참고 - [Advanced Tutorial](https://redux.js.org/advanced/advanced-tutorial))
 
-  
+<br />  
 
 ### Reducer
 
@@ -74,11 +74,18 @@
 - (previous) state와 action을 인자로 받아서 새로운 상태를 반환하는 **순수함수**
 - store에 전달된 action에 의해 상태가 어떻게 바뀔지를 정한다.
 - Reducer 내부에서 절대 해서는 안되는 작업은 다음과 같이 3가지가 있다.
-  - state를 직접적으로 수정하는 일 (Mutate its arguments)
-  - API 호출이나 Routing과 같이 side effect가 있는 일 (Perform side effects like API calls and routing transitions)
-  - `Date.now()` 나 `Math.random()` 같이 순수함수가 아닌 함수를 호출하는 일 (Call non-pure functions, e.g. `Date.now()` or `Math.random()`)
+  - state를 직접적으로 수정하는 일
+    > Mutate its arguments
+  - API 호출이나 Routing과 같이 side effect가 있는 일
+    > Perform side effects like API calls and routing transitions
+  - `Date.now()` 나 `Math.random()` 같이 순수함수가 아닌 함수를 호출하는 일
+    > Call non-pure functions, e.g. `Date.now()` or `Math.random()`
 
-> **Given the same arguments, it should calculate the next state and return it. No surprises. No side effects. No API calls. No mutations. Just a calculation.**
+<br />
+
+**Given the same arguments, it should calculate the next state and return it. <br />No surprises. No side effects. No API calls. No mutations. Just a calculation.**
+
+<br />
 
 ```js
 import { combineReducers, createStore } from 'redux'
@@ -114,6 +121,8 @@ const store = createStore(reducer)
   - ` Array.prototype.reduce(reducer, [initialValue])`에서 따온 것.
   - `reduce()`가 배열의 값을 특정 데이터로 변환하여 반환하는 것처럼, Reducer는 이전 상태값을 인자로 받아서 새로운 '최종 ' store 데이터를 반환한다.
 - [store.combineReducers](https://redux.js.org/api/combinereducers#combinereducersreducers) : 여러 개의 reducer를 프로퍼티로 가지는 객체를 인자로 받아서 하나의 reducer를 반환해주는 메서드
+
+<br />
 
 ## Three Principles
 
