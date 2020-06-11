@@ -129,4 +129,14 @@ state를 바꿀 수 있는 유일한 방법은 action(상태가 어떻게 바뀔
 
 action에 의해 state tree가 어떻게 바뀔건지 구체화 하기 위해서는 순수함수인 reducer가 있어야 한다.
 
-</detail>
+</details>
+
+<details markdown="1">
+<summary>React-Redux</summary>
+
+</details>
+
+<details markdown="1">
+<summary>Redux Middleware</summary>
+
+</details>
