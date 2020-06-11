@@ -10,7 +10,7 @@
 ## 1주차
 
 <details markdown="1">
-<summary>20.06.08 일일 스크럼</summary>
+<summary>20.06.08 일일 스크럼 & 팀빌딩</summary>
 
 ### 🚌 Alex
 
@@ -42,9 +42,7 @@
 ### 🦄 Reese
 
 - 오늘 할 일
-    - 기획서 분석 후
-       - [tasklist](https://docs.google.com/spreadsheets/d/1U-_ApHx159JGWFy9P9KViVSK9zQEAFZmE7JAQ2qmW0c/edit#gid=0) 작성
-       - 1주차 issue생성 및 milestone 작성
+    - 기획서 분석 및 1주차 milestone 작성
     - 사용 기술 스택 선정 및 학습 (Redux 도입해보고 싶어요)
 - 컨디션
     - 나른한 느낌이 있긴 하지만 좋은 편입니다.
@@ -52,6 +50,8 @@
     - 마지막 프로젝트인 만큼 유종의 미를 거두고 싶어요. 집중해서 해봐야겠습니다!
 
 </details>
+
+
 
 <details markdown="1">
 <summary>20.06.09 일일 스크럼</summary>
@@ -189,23 +189,58 @@
 ### 🚌 Alex
 
 - 어제 한 일
+    - JPA 공부
+    - Github OAuth 기능 구현 완료(Repository 저장하는것 제외)
+    - Dion PullRequest 보고 공부중
+    - 운동
+    - 알고리즘
 - 오늘 할 일
+    - 운동(했음)
+    - JPA 공부
+    - 디온이랑 DB관련 이야기를 해야할것 같습니다.
 - 컨디션
+    - 좋은데 너무 더워서 빨리 지칠것 같습니다.
+    - 죽음...심각...
 - 고민거리
+    - 개발에 영 속도가 붙지 않는중... 너무 더워서 그런거같습니다.
 
 ### 🐱 Dion
 
 - 어제 한 일
+    - TDD로 Mock API 개발하기
+    - C4 Model에서 C1 Model 그리기
+    - README.md 단장하기
+    - Github Project 생성
 - 오늘 할 일
+    - DB ERD 작성
+    - Infra Architecture 구성
+    - PR Template 수정
+    - 개인 공부
+    - 운동
+    - Spring REST Doc..?
+    - 백엔드 수업듣기
 - 컨디션
+    - 너무 덥네요... 어제 자다 더워서 깨서 컨디션이 영...
 - 고민거리
+    - 이전 Revert 된 커밋이 병합되면서 자꾸 gitignore를 지워서 어떻게 해야하나...
 
 ### 🦄 Reese
 
 - 어제 한 일
+    - 개발환경세팅
+    - Route 설정
+    - 디렉토리 구조 설계 (진행중)
 - 오늘 할 일
+    - Redux 학습
+    - 디렉토리 구조 설계
+    - OAuth 구현 준비
+    - 재사용 컴포넌트 구분 & 제작
+    - 알고리즘 1문제 풀고 정리
 - 컨디션
+    - 약간 피곤하지만 좋은 편입니다:)
 - 고민거리
+    - 이번주는 격일(월/수/...)로 운동을 하고 있어요. 운동하고 나면 피곤하긴 하지만 건강해지는 기분 + 성취감이 있어서 좋아요!
+    - 운동 안하는 날(화/목)에는 알고리즘 1문제를 풀고 정리하려고 해요. 화요일엔 못풀었는데 오늘은 꼭 풀겁니다..ㅋㅋ
 
 </details>
 
