@@ -14,6 +14,8 @@
 
 ## [Scrum](./Scrum)
 
+**[ERD좀 봐주세요](https://i.imgur.com/3T0TLGX.png)**
+
 ## Ground Rule
 
 ### ⏰ TimeRule
