@@ -14,7 +14,8 @@
 
 ## [Scrum](./Scrum)
 
-**[ERD좀 봐주세요](https://i.imgur.com/3T0TLGX.png)**
+**[ERD](https://i.imgur.com/3T0TLGX.png)**  
+**[C4Model](./C4-Model)**
 
 ## Ground Rule
 
