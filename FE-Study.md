@@ -1,6 +1,27 @@
 <details markdown="1">
 <summary>Redux</summary>
 
+<br />
+
+**"Redux is a predictable state container for Javascript apps."**
+
+which means
+
+1. It is for Javascript apps
+   - Can be used with React, Angular, Vue or even vanilla Javascript
+   - It is a library for Javascript applications
+2. It is a state container
+   - Redux stores the state of you application
+   - Consider a React app - state of component
+   - State of an app is the the state represented by all the individual components of that app (including data and UI logic)
+   - Redux will store and manage the application state
+     [![state](https://i.postimg.cc/qvC6VZgD/image.png)](https://postimg.cc/hXctVsLV)
+3. It is predictable
+   - In redux, all state transitions are explicit and it is possible to keep track of them
+   - The changes to your application's state become predictable
+
+<br />
+
 ## Core Concepts
 
 ### Action
@@ -137,6 +158,89 @@ state를 바꿀 수 있는 유일한 방법은 action(상태가 어떻게 바뀔
 ### Changes are made with pure functions
 
 action에 의해 state tree가 어떻게 바뀔건지 구체화 하기 위해서는 순수함수인 reducer가 있어야 한다.
+
+<br />
+
+## Data Flow
+
+1. **You call** `store.dispatch(action)` from anywhere in your app, including components and XHR callbacks, or even at scheduled intervals.
+
+   ```js
+   { type: 'LIKE_ARTICLE', articleId: 42 }
+    { type: 'FETCH_USER_SUCCESS', response: { id: 3, name: 'Mary' } }
+    { type: 'ADD_TODO', text: 'Read the Redux docs.' }
+   ```
+
+   
+
+2. **The Redux store calls the reducer function you gave it**. The store will pass two arguments to the reducer: the current state tree and the action.
+
+   > Reducer is a pure function. It only computes the next state. It should be completely predictable: calling it with the same inputs many times should produce the same outputs. It shouldn't perform any side effects like API calls or router transitions. These should happen before an action is dispatched. (performed by middleware)
+
+   ```js
+   // The current application state (list of todos and chosen filter)
+   let previousState = {
+     visibleTodoFilter: 'SHOW_ALL',
+     todos: [
+       {
+         text: 'Read the docs.',
+         complete: false
+       }
+     ]
+   }
+   
+   // The action being performed (adding a todo)
+   let action = {
+     type: 'ADD_TODO',
+     text: 'Understand the flow.'
+   }
+   
+   // Your reducer returns the next application state
+   let nextState = todoApp(previousState, action)
+   ```
+
+   
+
+3. **The root reducer may combine the output of multiple reducers into a single state tree.**
+
+   > Redux ships with a `combineReducers()`helper function, useful for "splitting" the root reducer into separate functions that each manage one branch of the state tree.
+
+   ```js
+   function todos(state = [], action) {
+     // Somehow calculate it...
+     return nextState
+   }
+   
+   function visibleTodoFilter(state = 'SHOW_ALL', action) {
+     // Somehow calculate it...
+     return nextState
+   }
+   
+   let todoApp = combineReducers({
+     todos,
+     visibleTodoFilter
+   });
+   ```
+
+   ```js
+   let nextTodos = todos(state.todos, action);
+   let nextVisibleTodoFilter = visibleTodoFilter(state.visibleTodoFilter, action);
+   ```
+
+   ```js
+   return {
+     todos: nextTodos,
+     visibleTodoFilter: nextVisibleTodoFilter
+   }
+   ```
+
+4. **The Redux store saves the complete state tree returned by the root reducer.**
+
+   Every listener registered with `store.subscribe(listener)`will now be invoked; listeners may call `store.getState()`to get the current state.
+
+   Now, the UI can be updated to reflect the new state. If you use bindings like React Redux, this is the point at which `component.setState(newState)`is called.
+
+
 
 </details>
 
