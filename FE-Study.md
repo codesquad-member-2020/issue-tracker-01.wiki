@@ -143,6 +143,117 @@ action에 의해 state tree가 어떻게 바뀔건지 구체화 하기 위해서
 <details markdown="1">
 <summary>React-Redux</summary>
 
+React Redux
+
+React + Redux ?
+
+
+
+React-Redux offers a couple of functions that will help you connect you react application with redux.
+
+컴포넌트를 Redux와 연동하기
+
+- react-redux에서 제공하는 connect함수를 사용한다.
+- 기본적인 syntax는 이렇다 -> connect(mapStateToProps, mapDispatchToProps)(Component)
+  - mapStateToProps  : store 안의 상태를 컴포넌트의 props로 넘겨주기 위해 설정하는 함수 / state를 인자로 받는다.
+  - mapDispatchToProps: action creator를 컴포넌트의 porps로 넘겨주기 위해 사용하는 함수 / store.dispatch를 인자로 받는다.
+- connect함수를 호출하고 나면 또 다른 함수를 반환하는데, 이 함수에 컴포넌트를 인자로 넘겨주면 Redux와 연동된 컴포넌트가 생성된다.
+      import React from "react";
+      import { connect } from "react-redux";
+      import { buyCake } from "../redux";
+      
+      const CakeContainer = props => {
+        return (
+          <div>
+            <h2>Number of cakes : {props.numOfCakes}</h2>
+            <button onClick={props.buyCake}>Buy Cake</button>
+          </div>
+        );
+      };
+      
+      const mapStateToProps = state => {
+        return {
+          numOfCakes: state.numOfCakes
+        };
+      };
+      
+      const mapDispatchToProps = dispatch => {
+        return {
+          buyCake: () => dispatch(buyCake())
+        };
+      };
+      
+      export default connect(
+        mapStateToProps,
+        mapDispatchToProps
+      )(CakeContainer);
+  
+
+React Redux + Hooks
+
+Redux store와 연동된 컴포넌트를 만들 때 connect함수 대신 React-Redux에서 제공하는 Hooks를 사용할 수도 있다.
+
+useSelector
+
+useSelector Hook을 사용하면 connect함수를 쓰지 않고도 Redux의 상태를 조회할 수 있다.
+
+    const result: any = useSelector(selector: Function, equalityFn?: Function)
+
+첫번째 인자인 selector함수는 여러 번에 걸쳐 임의의 시점에서 실행될 수 있으므로 순수해야한다.
+
+    import React from "react";
+    import { useSelector } from "react-redux";
+    import { buyCake } from "../redux";
+    
+    const HooksCakeContainer = () => {
+      const numOfCakes = useSelector(state => state.numOfCakes);
+      return (
+        <div>
+          <h2>Num of cakes : {numOfCakes}</h2>
+          <button>Buy Cake!</button>
+        </div>
+      );
+    };
+    
+    export default HooksCakeContainer;
+
+
+
+useDispatch
+
+useDitpatch Hook은 컴포넌트 내부에서 store.dispatch를 사용할 수 있게 해준다. 컴포넌트에서 action을 dispatch해야할 때 사용하면 된다.
+
+    const dispatch = useDispatch();
+    dispatch({ type: "SAMPLE_ACTION"});
+
+    import React from "react";
+    import { useSelector, useDispatch } from "react-redux";
+    import { buyCake } from "../redux";
+    
+    const HooksCakeContainer = () => {
+      const numOfCakes = useSelector(state => state.numOfCakes);
+      const dispatch = useDispatch();
+      return (
+        <div>
+          <h2>Num of cakes : {numOfCakes}</h2>
+          <button onClick={() => dispatch(buyCake())}>Buy Cake!</button>
+        </div>
+      );
+    };
+    
+    export default HooksCakeContainer;
+
+useStore
+
+useStore Hook을 사용하면 컴포넌트 내부에서 Redux store 객체를 직접 사용할 수 있다.
+
+    const store = useStore();
+    store.dispatch({ type: "SAMPLE_ACTION"});
+    store.getState();
+
+useStore는 컴포넌트에서 정말 어쩌다가 store에 직접 접근해야 하는 상황에만 사용해야 한다. 이런 경우는 흔치 않다.
+
+
 </details>
 
 <details markdown="1">
