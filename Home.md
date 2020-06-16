@@ -12,6 +12,8 @@
 ## [API Document](https://github.com/codesquad-member-2020/issue-tracker-01/wiki/API-Document)
 > [HackMd](https://hackmd.io/lScyiaPnQ3SECxKChGU-iw?edit)
 
+### [배포된 API Document(REST Docs)](http://13.124.148.192/api/docs/api-docs.html)
+
 ## [Scrum](./Scrum)
 
 **[ERD](https://i.imgur.com/3T0TLGX.png)**  
