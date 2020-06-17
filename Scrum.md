@@ -445,23 +445,61 @@
 ### 🚌 Alex
 
 - 어제 한 일
+    - TestCode 작성
+    - LoginController, LoginService쪽 Test에서 막혀있음
+        - login을 하면 response header에 location이 나와야하는데 null값이 나오는건지 mockMvc를 print찍어봐도 location이 실종...
+        - loginService에서 redirectGithub() 메소드만 별도로 실행시킬 경우 null값이 나옴...
 - 오늘 할 일
+    - TestCode 조금 더 해보기
+    - 공통수업(원격으로 참여 예정)
+    - 운동
+        - 운동하세요!!
+    - **회식 참여!!!**
+    - API 개발 도전
+    - secret.properties 환경변수로 옮기기
+    - docker에 mysql server 만들어서 local DB 환경 구성하기
 - 컨디션
+    - 보통입니다.
 - 고민거리
+    - 없습니다.
 
 ### 🐱 Dion
 
 - 어제 한 일
+    - 잠자기
+    - JPA 강의 듣기(Spring Data JPA 보다는 Hibernate 위주)
+    - Spring REST Docs 수정해서 배포
+        - http://13.124.148.192/api/docs/api-docs.html
+        - 오류가 생겨서 이를 수정하는 패치도 포함
+    - 결국 API 개발을 못해서 TDD는 포기할 예정
 - 오늘 할 일
+    - API 개발
+    - JPA 강의 듣기
+    - Alex랑 System.getEnv() 공부할 예정
+    - 알고리즘 공부
+    - 운동
+    - 백엔드 회식
+    - 코드스쿼드 공통 수업
 - 컨디션
+    - 어제 푹 쉬어서 좋습니다!
 - 고민거리
+    - 오늘 회식때문에 얼마 못하지 않을까 걱정이에요.
 
 ### 🦄 Reese
 
 - 어제 한 일
+    - FE 리액트 최적화 QnA 수업
+    - react-redux, redux-thunk 학습/정리/실습
 - 오늘 할 일
+    - react 스터디 과제 구현 기능 구체화 / 목표 설정
+    - 학습플랜 작성 및 송부
+    - 이번주 issue / milestone 작성
 - 컨디션
+    - 평소보다 깊게 잔 것 같아요. 개운하네요:)
 - 고민거리
+    - (크롱) "주어진 요구사항에서 더 나아가서 스스로 기술적인 도전과제를 만들고 완성해보세요."
+    - 안주하지 말고 계속해서 도전해봐야겠다!!🔥
+        - (디온) 리즈는 잘 할 수 있을거에요!! 화이팅!! 🚀
 
 </details>
 
