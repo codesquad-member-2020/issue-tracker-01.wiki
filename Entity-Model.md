@@ -1,0 +1,1 @@
+![Entity](https://dion-dropzone.s3.amazonaws.com/Issue-Tracker-C4Model-Entity.png)
