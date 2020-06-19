@@ -18,6 +18,7 @@
 
 **[ERD](https://i.imgur.com/3T0TLGX.png)**  
 **[C4Model](./C4-Model)**
+**[Entity Model)(./Entity-Model)**
 
 ## Ground Rule
 
