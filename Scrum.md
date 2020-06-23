@@ -713,23 +713,67 @@
 ### 🚌 Alex
 
 - 어제 한 일
+    - 운동
+    - JPA 강의 듣기
+    - 알고리즘 1문제
+    - 개구리책 읽기
+    - 백엔드 수업
 - 오늘 할 일
+    - Http 책 읽기
+    - 알고리즘 2문제
+    - 운동
 - 컨디션
+    - 피곤합니다.
 - 고민거리
+    - 에어팟 프로가 사고싶어졌어요.
+        - 사세요! 가즈아~~
 
 ### 🐱 Dion
 
 - 어제 한 일
+    - 테스트 코드 작성
+    - Label 생성 API 구현
+    - Label 목록(Labels, Filter) API 구현
+    - User 목록(Filter) API 구현(Author랑 Assignee에 적용가능)
+    - 백엔드 수업 듣기
+    - 이슈 만들기
 - 오늘 할 일
+    - Label 수정 삭제 API 구현(완료)
+    - MileStone 추가 수정 삭제 API 구현
+    - MileStone 목록(Milestones, Filter) API 구현
+    - 이슈 상세조회 API 구현
+    - 이슈 추가 API 구현
+    - 이슈 수정 API 구현
+    - Comment 추가 API 구현
+    - Comment 수정 API 구현
+    - Comment 삭제 issue 만들기
 - 컨디션
+    - 나쁘지 않은 것 같아요!
 - 고민거리
+    - 해야되는거
+        - API 일단 다 구현해야함
+        - Test Code 작성 가능할까? => 일단 Controller 쪽만?
+        - Rest Docs 제공 가능할까? (화, 수)
+        - View Layer를 그릴 수 있을까? (수, 목)
 
 ### 🦄 Reese
 
 - 어제 한 일
+    - 2주차 issue / milestone 생성
+    - Redux store / 디렉토리 구조 설계
+    - React에 Redux 연결 및 초기 데이터 fetching 테스트
 - 오늘 할 일
+    - FE 테스트코드 구현 학습자료 읽기
+    - (14:00 ~) FE 테스트코드 구현 QnA
+    - ~~(14:30 ~ 14:50)~~ 모의면접 with Crong
+    - 어제 작성한 코드를 더 Typescript스럽게 리팩토링하기
+    - 컴포넌트에 store 연동하고 렌더링 해보기
+    - 리액트 스터디 리뷰 준비
+    - (19:00 ~) 리액트 스터디 Review
 - 컨디션
+    - 좋습니다.
 - 고민거리
+    - 모의면접 기회를 가지는건 좋은데, 너무 준비가 안 된 상태라 주어진 시간을 최대한 활용하지 못하는 것 같아 아쉬워요.
 
 </details>
 
